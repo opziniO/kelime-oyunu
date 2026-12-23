@@ -1,0 +1,2946 @@
+[
+  {
+    "en": "abortion",
+    "tr": "kürtaj",
+    "level": 8,
+    "cefr": "C1",
+    "example": "When she learnt she was pregnant, she decided to have an abortion.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "absent",
+    "tr": "yok, mevcut olmayan",
+    "level": 4,
+    "cefr": "B1",
+    "example": "Over the open ocean, flies and other insects are largely absent.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "acceleration",
+    "tr": "ivme, hızlanma",
+    "level": 6,
+    "cefr": "B2",
+    "example": "My son's progress has really accelerated at school since we hired a private tutor for him.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "accumulate",
+    "tr": "biriktirmek, birikmek",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "Investigators haven't accumulated enough evidence to blame him yet.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "activation",
+    "tr": "aktifleştirme, etkinleştirme",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Having lost my remote control countless times, I think it is pretty handy to have a voice activation system.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "adhesive",
+    "tr": "yapışkan, yapıştırıcı",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "Use an adhesive to join the two parts together.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "adjustment",
+    "tr": "ayar; alışma",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The mechanic made the necessary adjustments to the engine.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "admiration",
+    "tr": "hayranlık, takdir",
+    "level": 6,
+    "cefr": "B2",
+    "example": "He gained the admiration of thousands of people when he became famous with the movie.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "adoption",
+    "tr": "evlat edinme; benimseme",
+    "level": 6,
+    "cefr": "B2",
+    "example": "When will you and your wife apply for adoption?",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "advance",
+    "tr": "ilerleme; ilerlemek; avans",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "The disease was far too advanced for the doctors to operate on the patient.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "advertise",
+    "tr": "reklam yapmak; duyurmak",
+    "level": 4,
+    "cefr": "B1",
+    "example": "These products have been heavily advertised for months.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "agent",
+    "tr": "vekil, temsilci, acenta",
+    "level": 4,
+    "cefr": "B1",
+    "example": "A good travel agent should be able to help you find a bargain airfare.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "aimless",
+    "tr": "amaçsız",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "These days, the ground state of most people is an aimless browsing of social media.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "allergic",
+    "tr": "alerjik",
+    "level": 4,
+    "cefr": "B1",
+    "example": "A positive skin test means that you may be allergic to a particular substance.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "allied",
+    "tr": "müttefik; birbirine bağlı",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The two emotions, loneliness and boredom, are closely allied.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "ancient",
+    "tr": "eski, antik",
+    "level": 4,
+    "cefr": "B1",
+    "example": "She is a famous archaeologist who specializes in ancient mummies.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "anticipation",
+    "tr": "beklenti, öngörü",
+    "level": 8,
+    "cefr": "C1",
+    "example": "We look forward to your lecture with eager anticipation.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "apparent",
+    "tr": "bariz, aşikar",
+    "level": 6,
+    "cefr": "B2",
+    "example": "He left the room suddenly for no apparent reason.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "appeal",
+    "tr": "istek, talep; cazibe, çekicilik",
+    "level": 6,
+    "cefr": "B2",
+    "example": "They made a direct appeal to the government for the funding of their film.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "aquatic",
+    "tr": "suda yaşayan; su ile ilgili",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "In some parts of the world snow and ice protect some plants and aquatic species.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "architect",
+    "tr": "mimar",
+    "level": 4,
+    "cefr": "B1",
+    "example": "My cousin, who is an architect, designed our new house.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "arrange",
+    "tr": "ayarlamak; düzenlemek",
+    "level": 4,
+    "cefr": "B1",
+    "example": "The choreographer was instructed to arrange a new dance pattern.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "assassinate",
+    "tr": "suikast düzenlemek",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "There were many attempts to assassinate the leader.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "assure",
+    "tr": "temin etmek; garanti vermek",
+    "level": 6,
+    "cefr": "B2",
+    "example": "We assure you of our full support during the selling process.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "astonishing",
+    "tr": "şaşırtıcı, hayret verici",
+    "level": 6,
+    "cefr": "B2",
+    "example": "It's astonishing to see how rude some people can be.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "attempt",
+    "tr": "teşebbüs; teşebbüs etmek",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "She has made no attempt to contact her mother.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "attitude",
+    "tr": "tavır, tutum",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "The government has taken a positive attitude towards the problems of the refugees.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "autobiography",
+    "tr": "otobiyografi, öz yaşam öyküsü",
+    "level": 6,
+    "cefr": "B2",
+    "example": "He wrote an autobiography for his children during his recent years.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "awkward",
+    "tr": "sakar; uygunsuz; biçimsiz",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "It was awkward of them to leave so soon.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "bark",
+    "tr": "havlamak, havlama",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "The dog gave a loud bark when it saw a stranger.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "belong",
+    "tr": "ait olmak",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "I'm sure that those books do not belong to me or to any of my friends.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "blank",
+    "tr": "boş; anlamsız; boşluk",
+    "level": 4,
+    "cefr": "B1",
+    "example": "We are supposed to fill in the blanks in the sentences.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "boastfully",
+    "tr": "övünerek, kendini överek",
+    "level": 8,
+    "cefr": "C1",
+    "example": "I boastfully explained how we avoided getting ill last winter.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "briefcase",
+    "tr": "evrak çantası, çanta",
+    "level": 4,
+    "cefr": "B1",
+    "example": "The man was wearing a torn suit and carrying an old briefcase.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "brilliantly",
+    "tr": "parlak bir şekilde, ışıl ışıl",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Her paintings are usually large and often brilliantly coloured.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "brunch",
+    "tr": "geç yapılan kahvaltı",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "Two recently opened restaurants will begin serving brunch this weekend.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "bump",
+    "tr": "vuruş, darbe; çarpmak",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "He got a bump on his head when he fell down.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "button",
+    "tr": "tuş; düğme",
+    "level": 2,
+    "cefr": "A2",
+    "example": "One of the buttons of my coat is missing.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "captivate",
+    "tr": "cezbetmek; tutsak etmek",
+    "level": 8,
+    "cefr": "C1",
+    "example": "The beautiful words of the poet captivated her and she loved it.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "careless",
+    "tr": "dikkatsiz; umursamaz",
+    "level": 4,
+    "cefr": "B1",
+    "example": "Boredom made him careless and clumsy.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "carry",
+    "tr": "taşımak; yanında taşımak",
+    "level": 2,
+    "cefr": "A2",
+    "example": "Help me carry these books, will you? They are really heavy.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "castle",
+    "tr": "kale",
+    "level": 2,
+    "cefr": "A2",
+    "example": "The castle is on the top of the hill and sees the whole town.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "cell",
+    "tr": "hücre",
+    "level": 4,
+    "cefr": "B1",
+    "example": "The cells of our body are mostly made up of water.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "charge",
+    "tr": "ücret talep etmek; suçlamak",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "We charge you a small fee for wrapping your gift.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "cheat",
+    "tr": "kopya çekmek; aldatmak",
+    "level": 4,
+    "cefr": "B1",
+    "example": "It was found that stressed students didn't generally cheat on tests.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "citizen",
+    "tr": "vatandaş",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "She is one of the prominent and hardworking citizens of the town.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "clap",
+    "tr": "alkışlamak; el çırpmak",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "The audience clapped the last contestant eagerly.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "clarify",
+    "tr": "açıklığa kavuşturmak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "I'll be happy to clarify the points that are still unclear.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "cluster",
+    "tr": "küme; kümelenmek",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "A cluster of excited young fans surrounded the singer.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "coast",
+    "tr": "kıyı, sahil",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "We travelled south for three hours along the coast.",
+    "source": "book_s4_p1"
+  },
+  {
+    "en": "coherently",
+    "tr": "tutarlı olarak",
+    "level": 8,
+    "cefr": "C1",
+    "example": "He couldn't express himself coherently, and seemed quite confused.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "collaboratively",
+    "tr": "işbirliği yaparak, işbirliği içinde",
+    "level": 8,
+    "cefr": "C1",
+    "example": "Doctors need to be able to work collaboratively as they perform operations together.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "collapse",
+    "tr": "çökme, çökmek",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Quite a few houses collapsed due to the earthquake.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "comfortable",
+    "tr": "rahat",
+    "level": 2,
+    "cefr": "A2",
+    "example": "The hotel was comfortable enough, so we stayed there for a few days.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "commercial",
+    "tr": "reklam; ticari",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "She has acted in a commercial for cars lately.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "committee",
+    "tr": "kurul; komisyon",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Mr Stanfield will manage the committee from now on.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "compete",
+    "tr": "yarışmak; rekabet etmek",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "I registered to compete in the race.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "complication",
+    "tr": "engel; sorun, karmaşıklık",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The treatment carries a high risk of complications.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "concern",
+    "tr": "kaygı; ilgi; ilgilendirmek",
+    "level": 6,
+    "cefr": "B2",
+    "example": "He had some concerns about her safety.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "conflict",
+    "tr": "anlaşmazlık; çatışma; çelişki",
+    "level": 6,
+    "cefr": "B2",
+    "example": "They hid their feelings to avoid conflict.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "congratulate",
+    "tr": "tebrik etmek, kutlamak",
+    "level": 4,
+    "cefr": "B1",
+    "example": "I must congratulate you on your excellent exam results.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "considerable",
+    "tr": "epeyce, çok sayıda, önemli ölçüde",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The pictures attracted considerable media attention.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "consistent",
+    "tr": "tutarlı",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "His statements were consistent with the evidence.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "constant",
+    "tr": "devamlı, sürekli; sabit",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The rate of unemployment remains fairly constant at around 10%.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "construction",
+    "tr": "inşaat; yapı",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "Construction of the new road has now been completed.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "container",
+    "tr": "kap, kutu",
+    "level": 4,
+    "cefr": "B1",
+    "example": "We will fill the container with water so that we can water the vegetables.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "contamination",
+    "tr": "kirlenme; kirletme",
+    "level": 8,
+    "cefr": "C1",
+    "example": "He thought there must have been some sort of contamination in the lab.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "controversial",
+    "tr": "tartışmaya açık",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "Censorship is a highly controversial subject in our country.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "convert",
+    "tr": "değiştirmek; dönüştürmek",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The new system converts kinetic energy into electricity as the train slows down.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "convince",
+    "tr": "ikna etmek",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "She was convinced that something was wrong.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "cool",
+    "tr": "serin, soğuk; soğumak",
+    "level": 2,
+    "cefr": "A2",
+    "example": "It will probably get cooler later, so bring a coat.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "cooperation",
+    "tr": "işbirliği; ortaklık",
+    "level": 6,
+    "cefr": "B2",
+    "example": "It is vital to have good cooperation in many games.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "coordination",
+    "tr": "düzenleme, koordinasyon",
+    "level": 6,
+    "cefr": "B2",
+    "example": "You need to have good hand and eye coordination to play racket sports.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "cottage",
+    "tr": "kır evi",
+    "level": 4,
+    "cefr": "B1",
+    "example": "He moved from his cottage to the newer and larger house.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "countryside",
+    "tr": "kırsal bölge",
+    "level": 4,
+    "cefr": "B1",
+    "example": "I went to the countryside during my vacation.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "court",
+    "tr": "mahkeme; kort",
+    "level": 4,
+    "cefr": "B1",
+    "example": "The house by the sea has a swimming pool and a tennis court.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "cover",
+    "tr": "kapak; (mesafe) katetmek",
+    "level": 4,
+    "cefr": "B1",
+    "example": "It took them four days to cover 150 miles.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "cowardly",
+    "tr": "korkak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "It is not cowardly to be afraid when you are in danger.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "crash",
+    "tr": "çarpışma, kaza; kaza yapmak",
+    "level": 4,
+    "cefr": "B1",
+    "example": "Luckily, everybody survived the train crash.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "crime",
+    "tr": "suç",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "Many crimes are never reported to the police.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "crossroads",
+    "tr": "kavşak; dönüm noktası",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "Turn left at the next crossroads, please.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "crush",
+    "tr": "ezmek; aşk",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "You should crush the mints by gently hitting them with a hammer.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "curtain",
+    "tr": "perde",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "Curtains separate the beds in the hospital room.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "custom",
+    "tr": "gelenek, görenek",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "That custom died out in the nineteenth century.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "damage",
+    "tr": "zarar; zarar vermek",
+    "level": 4,
+    "cefr": "B1",
+    "example": "The building was badly damaged by fire.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "date",
+    "tr": "tarih; randevu; biriyle çıkmak",
+    "level": 2,
+    "cefr": "A2",
+    "example": "She suggested an earlier date for the meeting.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "deadly",
+    "tr": "öldürücü, ölümcül",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "Natural disasters and nuclear power plants are a deadly mix.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "deduction",
+    "tr": "çıkarsama, sonuç çıkarma",
+    "level": 8,
+    "cefr": "C1",
+    "example": "She arrived at a conclusion by logical deduction.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "delicacy",
+    "tr": "incelik, zarafet; duyarlılık",
+    "level": 8,
+    "cefr": "C1",
+    "example": "He handled the situation with extreme delicacy.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "describe",
+    "tr": "tarif etmek, betimlemek",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "He briefly described what happened at the party.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "despair",
+    "tr": "umutsuzluk; umutsuzluğa kapılmak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "I was totally overcome with a feeling of despair.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "destiny",
+    "tr": "kader",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Do you believe in fate or do you think that we control our destiny?",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "detective",
+    "tr": "dedektif",
+    "level": 4,
+    "cefr": "B1",
+    "example": "She hired a private detective to follow her husband.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "devastating",
+    "tr": "yıkıcı, yok edici",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "His decision has had devastating effects on our department.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "diameter",
+    "tr": "çap, en",
+    "level": 6,
+    "cefr": "B2",
+    "example": "They will dig a hole that's two feet deep and three feet in diameter.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "dig",
+    "tr": "kazmak",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "My dog likes digging holes in the garden.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "dimension",
+    "tr": "boyut, yön",
+    "level": 6,
+    "cefr": "B2",
+    "example": "She carefully measured each dimension of the room.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "discard",
+    "tr": "atmak, ıskartaya çıkarmak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The idea of buying a new house is now completely discarded.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "discharge",
+    "tr": "akıntı; akıtmak; tahliye etmek",
+    "level": 8,
+    "cefr": "C1",
+    "example": "Industrial plants discharge highly toxic materials into rivers.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "discrimination",
+    "tr": "ayrım, fark gözetme",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The law prohibits discrimination in hiring.",
+    "source": "book_s4_p2"
+  },
+  {
+    "en": "dispute",
+    "tr": "anlaşmazlık; karşı çıkmak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "No one would dispute that the national security laws need reforms.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "disruption",
+    "tr": "bozma, aksama, bozulma",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The city centre suffered some disruption due to the storm.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "distribution",
+    "tr": "dağıtım; dağılım",
+    "level": 6,
+    "cefr": "B2",
+    "example": "These birds have a wide geographical distribution.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "divert",
+    "tr": "saptırmak, yön değiştirmek",
+    "level": 8,
+    "cefr": "C1",
+    "example": "They decided to divert the river to protect the village.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "doll",
+    "tr": "oyuncak bebek",
+    "level": 2,
+    "cefr": "A2",
+    "example": "My aunt has a collection of beautiful porcelain dolls.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "drawback",
+    "tr": "eksiklik, sakınca",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "One of the drawbacks of living with someone is sharing a bathroom.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "dubious",
+    "tr": "şüpheci, su götürür",
+    "level": 8,
+    "cefr": "C1",
+    "example": "It seems dubious that he has got so much money.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "dummy",
+    "tr": "aptal; maket",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "I don't know the guy so well, but believe me, he's no dummy.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "duty",
+    "tr": "görev",
+    "level": 4,
+    "cefr": "B1",
+    "example": "It was Sally's duty to clean the house at the weekend.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "eclipse",
+    "tr": "ay veya güneş tutulması",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The latest solar eclipse was visible across the region.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "edit",
+    "tr": "düzenlemek; baskıya hazırlamak",
+    "level": 4,
+    "cefr": "B1",
+    "example": "This chapter needs to be edited before we print it.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "education",
+    "tr": "eğitim",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "She received her education at private schools.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "elderly",
+    "tr": "yaşlı",
+    "level": 4,
+    "cefr": "B1",
+    "example": "Elderly professors should be addressed formally at first encounter.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "empire",
+    "tr": "imparatorluk",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "She turned a tiny business into a worldwide empire.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "energetically",
+    "tr": "enerjik bir şekilde, çaba harcayarak",
+    "level": 6,
+    "cefr": "B2",
+    "example": "They are working together energetically on the project.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "enforcement",
+    "tr": "yürürlük, uygulama",
+    "level": 8,
+    "cefr": "C1",
+    "example": "An effective enforcement would punish those who break the rules.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "engine",
+    "tr": "motor",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "The car has a four-cylinder engine and it's very good.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "enhance",
+    "tr": "geliştirmek; zenginleştirmek",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "This income helps us maintain and enhance the environment of our islands.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "equivalent",
+    "tr": "denk, eşit; dengi, eşiti",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The equivalent of a month's rain fell in the region in 24 hours.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "essay",
+    "tr": "makale, deneme",
+    "level": 4,
+    "cefr": "B1",
+    "example": "A number of universities extended essay deadlines this term.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "evenly",
+    "tr": "eşit bir şekilde",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Parliamentary seats are split evenly between the two parties.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "exaggeration",
+    "tr": "abartı",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "It's no exaggeration to say that the future of our society will be better.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "excavate",
+    "tr": "kazı yapmak",
+    "level": 8,
+    "cefr": "C1",
+    "example": "Ancient remains were found in the area where we were excavating.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "expedition",
+    "tr": "gezi, keşif gezisi",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The aim of the expedition was to explore the natural beauties of the city.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "expel",
+    "tr": "atmak, kovmak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The student was expelled from the school because of his poor performance.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "experiment",
+    "tr": "deney; deney yapmak",
+    "level": 4,
+    "cefr": "B1",
+    "example": "Chemicals exploded during the science experiment.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "expire",
+    "tr": "süresi dolmak",
+    "level": 6,
+    "cefr": "B2",
+    "example": "There's more to do until the contracts expire next year.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "expression",
+    "tr": "ifade; deyim; yüz ifadesi",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "I could not understand what he was trying to say from his expressions.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "extensive",
+    "tr": "yaygın, geniş, kapsamlı",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "Further extensive studies will be needed to gather more data.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "fall",
+    "tr": "inmek, düşmek",
+    "level": 2,
+    "cefr": "A2",
+    "example": "She slipped and fell down on the ice.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "fascinate",
+    "tr": "büyülemek, hayran bırakmak",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Our heritage continues to fascinate people from around the world.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "feasible",
+    "tr": "uygulanabilir",
+    "level": 8,
+    "cefr": "C1",
+    "example": "It is not feasible to reduce prices when our costs are increasing.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "fee",
+    "tr": "ücret, harç",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "How much is the monthly fee of this swimming school?",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "figure",
+    "tr": "şekil; kişi, şahıs",
+    "level": 4,
+    "cefr": "B1",
+    "example": "He is a popular figure among comic book fans.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "finance",
+    "tr": "finansman, maliye; ödemek",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The charity had little time to find alternative finance before funding ran out.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "fine",
+    "tr": "iyi, güzel; para cezası",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "I got a £200 fine for exceeding the speed limit.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "fingerprint",
+    "tr": "parmak izi",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "The man was linked to the theft through fingerprint evidence.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "fire",
+    "tr": "ateş; yangın; işten kovmak",
+    "level": 2,
+    "cefr": "A2",
+    "example": "Three people were injured in that terrible forest fire.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "fit",
+    "tr": "uymak; uygun",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "A newborn kangaroo is small enough to fit into a teaspoon.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "flow",
+    "tr": "akmak; akım, akıntı",
+    "level": 4,
+    "cefr": "B1",
+    "example": "Drinking water has to be protected from the salty flow.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "force",
+    "tr": "zorlamak, mecbur bırakmak",
+    "level": 4,
+    "cefr": "B1",
+    "example": "They forced us to work for long hours without pay.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "forceful",
+    "tr": "güçlü, etkileyici",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "They say that he was a very eloquent and forceful speaker.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "forecast",
+    "tr": "tahmin; tahmin etmek",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "The company has forecast a 25% drop in their profit.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "foremost",
+    "tr": "önde gelen, en önemli",
+    "level": 8,
+    "cefr": "C1",
+    "example": "This party puts education first and foremost.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "former",
+    "tr": "önceki",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "Our new coach is a former professional football player.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "formulation",
+    "tr": "düzenleme, formül haline getirme",
+    "level": 8,
+    "cefr": "C1",
+    "example": "The new formulation helps sustain cells in test tubes.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "fortify",
+    "tr": "güçlendirmek",
+    "level": 8,
+    "cefr": "C1",
+    "example": "These pills are used to fortify the body against infection.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "foundation",
+    "tr": "kurma, kuruluş; vakıf; temel",
+    "level": 6,
+    "cefr": "B2",
+    "example": "They established a foundation to help children in need.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "frame",
+    "tr": "çerçeve; gövde; çerçevelemek",
+    "level": 4,
+    "cefr": "B1",
+    "example": "He cleaned the frames quite carefully in order not to break them.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "frankly",
+    "tr": "açıkça, dobra dobra",
+    "level": 6,
+    "cefr": "B2",
+    "example": "You can speak to me frankly. I will not judge you.",
+    "source": "book_s4_p3"
+  },
+  {
+    "en": "fruitfully",
+    "tr": "verimli bir şekilde",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "Every cent must be spent wisely and fruitfully.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "fully",
+    "tr": "tamamen",
+    "level": 4,
+    "cefr": "B1",
+    "example": "Residents and staff have been notified and will be kept fully informed.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "fundamental",
+    "tr": "esas, temel",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "A fundamental turning point has been reached in the project.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "furious",
+    "tr": "kızgın, öfkeli",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The owner got furious after her application was rejected.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "gather",
+    "tr": "toplamak, toplanmak",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "The troops gather on the border when a possible threat occurs.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "gem",
+    "tr": "değerli taş",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "She bought a ring set with precious gems on it.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "generation",
+    "tr": "nesil",
+    "level": 4,
+    "cefr": "B1",
+    "example": "I think voters have a responsibility to future generations.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "genre",
+    "tr": "edebi tür, tarz",
+    "level": 6,
+    "cefr": "B2",
+    "example": "They have invented a new genre of rock music.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "gigantic",
+    "tr": "büyük, devasa",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "There was a gigantic mess at the concert.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "glance",
+    "tr": "göz atma; göz atmak",
+    "level": 6,
+    "cefr": "B2",
+    "example": "At first glance, frankly, they don't seem remarkable.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "graceful",
+    "tr": "zarif, hoş",
+    "level": 6,
+    "cefr": "B2",
+    "example": "She has become a very graceful dancer.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "grant",
+    "tr": "bağışlamak; bağış",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The money is used for small grants to several organizations.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "greet",
+    "tr": "selam vermek; karşılamak",
+    "level": 4,
+    "cefr": "B1",
+    "example": "He was expected to greet the visitors, but he did not.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "hammer",
+    "tr": "çekiç",
+    "level": 4,
+    "cefr": "B1",
+    "example": "The wooden frame was fixed tightly with a hammer.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "handle",
+    "tr": "sap, kol; ele almak, uğraşmak",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "Congratulations! You handled that really well.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "hang",
+    "tr": "asmak",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "You can hang your coat behind the door in the living room.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "hatred",
+    "tr": "nefret",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Long conflicts often lead to hatred and division.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "hazardous",
+    "tr": "tehlikeli, riskli",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "Heavy rainfall makes driving conditions hazardous.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "herbal",
+    "tr": "bitkisel",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "He advised me to use herbal medicines to heal.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "hibernate",
+    "tr": "kış uykusuna yatmak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "Bats hibernate during winter months.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "hinder",
+    "tr": "engel olmak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "We don't want to say anything that could hinder the investigation.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "honeymoon",
+    "tr": "balayı",
+    "level": 4,
+    "cefr": "B1",
+    "example": "The famous couple are driving through Turkey for their honeymoon.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "honourably",
+    "tr": "şerefle, onurla",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "George very honourably offered us his resignation because of his mistakes.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "hostage",
+    "tr": "rehine",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The group took the travellers hostage during the raid.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "humour",
+    "tr": "espri; espri anlayışı",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "He has an incredible sense of humour and makes me laugh all the time.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "imaginative",
+    "tr": "yaratıcı",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Children always come up with new imaginative ways of doing something.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "immense",
+    "tr": "muazzam, harika",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "She has an immense talent for football, more than any other player.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "immigrate",
+    "tr": "göç etmek",
+    "level": 6,
+    "cefr": "B2",
+    "example": "We are planning to immigrate to a house big enough for all of us.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "implement",
+    "tr": "yerine getirmek, uygulamaya koymak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "We hope the government will implement the new law.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "in advance",
+    "tr": "önceden; peşin",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "You need to book weeks in advance.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "inconvenient",
+    "tr": "uygunsuz, elverişsiz",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Some visitors will find these schedule changes inconvenient.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "indefinite",
+    "tr": "belirsiz",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "We have been stuck here for an indefinite period of time.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "indirectly",
+    "tr": "dolaylı olarak",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Forests play an important role indirectly in people's well-being.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "induce",
+    "tr": "ikna etmek; tetiklemek",
+    "level": 8,
+    "cefr": "C1",
+    "example": "The medicine may induce drowsiness in some patients.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "industrious",
+    "tr": "çalışkan",
+    "level": 8,
+    "cefr": "C1",
+    "example": "The industrious young man finished his four-year degree in two years.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "inevitable",
+    "tr": "kaçınılmaz",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The changing of the seasons is an inevitable aspect of climate.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "inferior",
+    "tr": "aşağı, düşük",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "This cheaper model is clearly inferior to the original.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "ingenuity",
+    "tr": "beceri; pratik zeka",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The wise hunter had the ingenuity to survive without camping supplies.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "innocence",
+    "tr": "masumiyet",
+    "level": 6,
+    "cefr": "B2",
+    "example": "He tried to prove his innocence with clear evidence.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "insecure",
+    "tr": "güvensiz, emniyetsiz",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Constant arguments make children feel very vulnerable and insecure.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "integration",
+    "tr": "birleşme, bütünleşme",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The integration of several departments improved efficiency.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "intellectual",
+    "tr": "fikirsel; aydın",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "I encourage my children to play intellectual games like chess.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "intensive",
+    "tr": "yoğun, aşırı",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The intensive course did marvels for my French.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "interception",
+    "tr": "önleme, engelleme",
+    "level": 8,
+    "cefr": "C1",
+    "example": "Their rivals made an interception that halted their progress.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "interconnected",
+    "tr": "birbirine bağlı",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The problems of poverty and unemployment are interconnected.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "interest",
+    "tr": "ilgilendirmek; ilgi; faiz",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "Although Pat had no interest in the piano, she tried a lesson.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "interpretation",
+    "tr": "yorum; sözlü tercüme",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "My interpretation of the portrait is much different from the artist's.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "intimate",
+    "tr": "samimi, yakın",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "She has an intimate friendship with her teammate.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "intruder",
+    "tr": "izinsiz veya zorla giren kimse",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The dogs barked furiously at the intruder.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "invaluable",
+    "tr": "çok değerli, paha biçilemez",
+    "level": 8,
+    "cefr": "C1",
+    "example": "Her experience has been invaluable in our work on the project.",
+    "source": "book_s4_p4"
+  },
+  {
+    "en": "grumble",
+    "tr": "söylenmek, homurdanmak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "Although the two brothers often grumble about minor issues, they support each other.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "moan",
+    "tr": "sızlanmak, inlemek",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "He always starts to moan whenever there is extra homework.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "recollect",
+    "tr": "hatırlamak, anımsamak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "She could barely recollect the details of the accident from years ago.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "aptitude",
+    "tr": "yetenek, yatkınlık",
+    "level": 8,
+    "cefr": "C1",
+    "example": "The student has a natural aptitude for learning foreign languages.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "resilience",
+    "tr": "dayanıklılık, çabuk toparlanma",
+    "level": 8,
+    "cefr": "C1",
+    "example": "The young athlete demonstrated remarkable resilience despite facing difficulties.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "hostility",
+    "tr": "düşmanlık",
+    "level": 8,
+    "cefr": "C1",
+    "example": "He could not hide his hostility towards the employees who broke the rules.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "hostile",
+    "tr": "düşmanca",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The crowd gave the visiting team a hostile reception.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "prospect",
+    "tr": "olasılık, beklenti, gelecek umudu",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The prospect of studying abroad excited the whole class.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "distraction",
+    "tr": "dikkat dağıtan şey",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Turn off notifications to avoid any distraction while studying.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "bring about",
+    "tr": "sebep olmak, yol açmak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The new regulations are expected to bring about significant changes.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "make acquaintance with",
+    "tr": "biriyle tanışmak",
+    "level": 8,
+    "cefr": "C1",
+    "example": "She was eager to make acquaintance with the visiting researchers.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "dissent",
+    "tr": "muhalefet, anlaşmazlık",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The politician's proposal faced strong dissent from opposition parties.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "mentor",
+    "tr": "akıl hocası, rehber",
+    "level": 6,
+    "cefr": "B2",
+    "example": "Experienced professors act as mentors for students beginning their careers.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "accuse",
+    "tr": "suçlamak",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "The witness refused to accuse the suspect without sufficient evidence.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "accusation",
+    "tr": "suçlama, itham",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "He strongly denied every accusation made against him.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "acknowledge",
+    "tr": "kabul etmek, onaylamak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The scientist refused to acknowledge the error without proof.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "tutor",
+    "tr": "özel öğretmen; ders vermek",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "Her parents hired a private tutor to help her prepare for the exam.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "gaze",
+    "tr": "uzun uzun bakmak, dik dik bakmak",
+    "level": 6,
+    "cefr": "B2",
+    "example": "He sat by the window and began to gaze at the stars.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "ordinance",
+    "tr": "yönetmelik, kanun hükmü",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The city introduced a new ordinance to regulate traffic in crowded centres.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "barely",
+    "tr": "güç bela, zar zor, neredeyse hiç",
+    "level": 6,
+    "cefr": "B2",
+    "example": "She could barely remember the details of the trip.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "partially",
+    "tr": "kısmen",
+    "level": 6,
+    "cefr": "B2",
+    "example": "The new policy will only partially solve the problem.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "rarely",
+    "tr": "nadiren",
+    "level": 4,
+    "cefr": "B1",
+    "example": "We rarely see snow in that coastal town.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "tremendously",
+    "tr": "muazzam ölçüde, son derece",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The company's profits have increased tremendously over the last decade.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "sentimentally",
+    "tr": "duygusal bir şekilde",
+    "level": 8,
+    "cefr": "C1",
+    "example": "She spoke sentimentally about her childhood home.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "sentimental",
+    "tr": "duygusal, içli",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "This old watch has great sentimental value for our family.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "put forward",
+    "tr": "öne sürmek, teklif etmek",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The researcher put forward a new theory to explain the behaviour.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "outlaw",
+    "tr": "yasaklamak, yasa dışı ilan etmek",
+    "level": 8,
+    "cefr": "C1",
+    "example": "The government decided to outlaw the use of certain toxic chemicals.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "plausible",
+    "tr": "makul, akla yatkın",
+    "level": 8,
+    "cefr": "C1",
+    "example": "It is quite plausible that climate change will have serious consequences.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "alien",
+    "tr": "yabancı, alışılmadık",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "That lifestyle felt completely alien to the newcomers.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "ascending",
+    "tr": "yükselen, artan",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "Arrange the numbers in ascending order from smallest to largest.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "akin",
+    "tr": "benzer, yakın",
+    "level": 8,
+    "cefr": "C1",
+    "example": "The two theories are remarkably akin in their basic assumptions.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "ban",
+    "tr": "yasak; yasaklamak",
+    "level": 4,
+    "cefr": "B1",
+    "example": "The school decided to ban phones during exams.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "allege",
+    "tr": "iddia etmek, ileri sürmek",
+    "level": 8,
+    "cefr": "C1",
+    "example": "He could not provide any evidence to support what he had alleged.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "arduous",
+    "tr": "zorlu, çetin, zahmetli",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The mountain climbers found the journey extremely arduous.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "substantial",
+    "tr": "önemli, hatırı sayılır",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "They made a substantial donation to the local library.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "substantially",
+    "tr": "önemli ölçüde, büyük ölçüde",
+    "level": 8,
+    "cefr": "C1",
+    "example": "Traffic has increased substantially over the past five years.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "deduce",
+    "tr": "sonuç çıkarmak, akıl yürütmek",
+    "level": 8,
+    "cefr": "C1",
+    "example": "From the clues on the floor, we can deduce how it happened.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "remarkably",
+    "tr": "dikkate değer ölçüde",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "She adapted remarkably fast to the new school environment.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "indeed",
+    "tr": "gerçekten, doğrusu, hatta",
+    "level": 5,
+    "cefr": "B1+",
+    "example": "It was a very cold morning indeed.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "bid",
+    "tr": "teklif; teklif vermek",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "The company made a generous bid for the building, but the owner rejected it.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "rational",
+    "tr": "mantıklı, akılcı",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "We need a calm and rational solution to this disagreement.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "drastically",
+    "tr": "büyük ölçüde, köklü şekilde",
+    "level": 8,
+    "cefr": "C1",
+    "example": "The number of people moving to cities has increased drastically.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "trigger",
+    "tr": "tetiklemek, başlatmak",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "Loud noise can easily trigger an alarm in the museum.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "glimpse",
+    "tr": "kısa bakış, göz ucuyla görme",
+    "level": 7,
+    "cefr": "B2+",
+    "example": "We caught a brief glimpse of the mountain peak through the clouds.",
+    "source": "quiz_sheet"
+  },
+  {
+    "en": "apple",
+    "tr": "elma",
+    "level": 1,
+    "cefr": "A1",
+    "example": "She ate a fresh red apple for breakfast.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "book",
+    "tr": "kitap",
+    "level": 1,
+    "cefr": "A1",
+    "example": "I read a good book before going to sleep.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "water",
+    "tr": "su",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Please drink enough water every day.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "house",
+    "tr": "ev",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Their house has a small garden with flowers.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "school",
+    "tr": "okul",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Students arrive at school early in the morning.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "friend",
+    "tr": "arkadaş",
+    "level": 1,
+    "cefr": "A1",
+    "example": "He is my closest friend from class.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "happy",
+    "tr": "mutlu",
+    "level": 1,
+    "cefr": "A1",
+    "example": "She felt very happy when she saw her score.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "table",
+    "tr": "masa",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Put the keys on the wooden table.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "window",
+    "tr": "pencere",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Open the window to let some fresh air in.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "morning",
+    "tr": "sabah",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Every morning I walk to the bus stop.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "street",
+    "tr": "sokak, cadde",
+    "level": 1,
+    "cefr": "A1",
+    "example": "This street is very quiet at night.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "family",
+    "tr": "aile",
+    "level": 1,
+    "cefr": "A1",
+    "example": "We eat dinner together as a family.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "teacher",
+    "tr": "öğretmen",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Our teacher explained the lesson clearly.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "money",
+    "tr": "para",
+    "level": 1,
+    "cefr": "A1",
+    "example": "He saved money to buy a new bicycle.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "music",
+    "tr": "müzik",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Listening to music helps me relax.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "night",
+    "tr": "gece",
+    "level": 1,
+    "cefr": "A1",
+    "example": "The stars look bright at night.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "bread",
+    "tr": "ekmek",
+    "level": 1,
+    "cefr": "A1",
+    "example": "My father bought warm bread from the bakery.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "chair",
+    "tr": "sandalye",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Please pull up a chair and sit down.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "clock",
+    "tr": "saat",
+    "level": 1,
+    "cefr": "A1",
+    "example": "The clock on the wall shows nine o'clock.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "river",
+    "tr": "nehir",
+    "level": 1,
+    "cefr": "A1",
+    "example": "A wide river flows near the village.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "green",
+    "tr": "yeşil",
+    "level": 1,
+    "cefr": "A1",
+    "example": "The park is full of green trees in spring.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "clean",
+    "tr": "temiz; temizlemek",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Always keep your desk clean and tidy.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "sleep",
+    "tr": "uyumak",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Teenagers need enough hours to sleep well.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "write",
+    "tr": "yazmak",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Write your name at the top of the page.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "train",
+    "tr": "tren",
+    "level": 1,
+    "cefr": "A1",
+    "example": "The morning train leaves at seven sharp.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "smile",
+    "tr": "gülümsemek; gülümseme",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Her warm smile made everyone feel welcome.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "light",
+    "tr": "ışık; hafif",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Turn on the light because it is getting dark.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "rain",
+    "tr": "yağmur; yağmak",
+    "level": 1,
+    "cefr": "A1",
+    "example": "Heavy rain kept us indoors all afternoon.",
+    "source": "bonus_a1"
+  },
+  {
+    "en": "borrow",
+    "tr": "ödünç almak",
+    "level": 2,
+    "cefr": "A2",
+    "example": "Can I borrow your dictionary for ten minutes?",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "bridge",
+    "tr": "köprü",
+    "level": 2,
+    "cefr": "A2",
+    "example": "We walked across the old stone bridge.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "decide",
+    "tr": "karar vermek",
+    "level": 2,
+    "cefr": "A2",
+    "example": "We need to decide which city to visit next.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "desert",
+    "tr": "çöl",
+    "level": 2,
+    "cefr": "A2",
+    "example": "Very few plants grow in a dry desert.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "empty",
+    "tr": "boş",
+    "level": 2,
+    "cefr": "A2",
+    "example": "The classroom was completely empty after the bell.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "forget",
+    "tr": "unutmak",
+    "level": 2,
+    "cefr": "A2",
+    "example": "Don't forget to bring your notebook tomorrow.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "guest",
+    "tr": "misafir",
+    "level": 2,
+    "cefr": "A2",
+    "example": "Every guest received a cup of hot tea.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "health",
+    "tr": "sağlık",
+    "level": 2,
+    "cefr": "A2",
+    "example": "Regular exercise is essential for good health.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "island",
+    "tr": "ada",
+    "level": 2,
+    "cefr": "A2",
+    "example": "They took a small ferry to the island.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "journey",
+    "tr": "yolculuk",
+    "level": 2,
+    "cefr": "A2",
+    "example": "The bus journey took almost four hours.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "kitchen",
+    "tr": "mutfak",
+    "level": 2,
+    "cefr": "A2",
+    "example": "A lovely smell came from the kitchen.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "library",
+    "tr": "kütüphane",
+    "level": 2,
+    "cefr": "A2",
+    "example": "I study quietly in the school library.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "mirror",
+    "tr": "ayna",
+    "level": 2,
+    "cefr": "A2",
+    "example": "He looked in the mirror before leaving.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "noise",
+    "tr": "gürültü",
+    "level": 2,
+    "cefr": "A2",
+    "example": "Please stop making so much noise outside.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "opinion",
+    "tr": "fikir, görüş",
+    "level": 2,
+    "cefr": "A2",
+    "example": "Everyone is free to share their opinion.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "polite",
+    "tr": "kibar, nazik",
+    "level": 2,
+    "cefr": "A2",
+    "example": "It is always polite to say thank you.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "promise",
+    "tr": "söz vermek; söz",
+    "level": 2,
+    "cefr": "A2",
+    "example": "She kept her promise to help her friend.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "repair",
+    "tr": "tamir etmek",
+    "level": 2,
+    "cefr": "A2",
+    "example": "He knows how to repair an old bicycle.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "season",
+    "tr": "mevsim; sezon",
+    "level": 2,
+    "cefr": "A2",
+    "example": "Autumn is my favourite season of the year.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "wallet",
+    "tr": "cüzdan",
+    "level": 2,
+    "cefr": "A2",
+    "example": "He found a lost wallet near the bench.",
+    "source": "bonus_a2"
+  },
+  {
+    "en": "advice",
+    "tr": "tavsiye, öğüt",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "My teacher gave me useful advice before the exam.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "century",
+    "tr": "yüzyıl",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "This monument was built in the nineteenth century.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "choice",
+    "tr": "seçim, tercih",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "Making the right choice takes calm thinking.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "danger",
+    "tr": "tehlike",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "The sign warns drivers about possible danger.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "effort",
+    "tr": "çaba, gayret",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "Success requires steady effort every single week.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "famous",
+    "tr": "ünlü, meşhur",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "Istanbul is famous for its rich history.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "habit",
+    "tr": "alışkanlık",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "Reading daily is a wonderful habit to build.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "improve",
+    "tr": "geliştirmek, iyileştirmek",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "Practice will quickly improve your pronunciation.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "memory",
+    "tr": "hafıza, anı",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "That summer trip is my happiest memory.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "patient",
+    "tr": "sabırlı; hasta",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "Please be patient while the page loads.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "prepare",
+    "tr": "hazırlamak, hazırlanmak",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "We must prepare carefully for the presentation.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "result",
+    "tr": "sonuç",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "The final result surprised the whole team.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "shadow",
+    "tr": "gölge",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "The tall tree cast a long shadow.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "silent",
+    "tr": "sessiz",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "The hall fell completely silent before the speech.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "urgent",
+    "tr": "acil",
+    "level": 3,
+    "cefr": "A2+",
+    "example": "She received an urgent call from the office.",
+    "source": "bonus_a2+"
+  },
+  {
+    "en": "ubiquitous",
+    "tr": "her yerde bulunan, yaygın",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Smartphones have become ubiquitous in modern daily life.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "ephemeral",
+    "tr": "geçici, kısa ömürlü",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Online trends are often intensely popular yet ephemeral.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "pragmatic",
+    "tr": "pragmatik, faydacı, pratik",
+    "level": 9,
+    "cefr": "C2",
+    "example": "They took a pragmatic approach to solving the budget shortfall.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "ambiguous",
+    "tr": "belirsiz, muğlak, iki anlamlı",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The wording of the contract remained dangerously ambiguous.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "scrutinize",
+    "tr": "titizlikle incelemek",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Auditors carefully scrutinize every financial statement.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "corroborate",
+    "tr": "doğrulamak, teyit etmek",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Two independent witnesses corroborated his account.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "mitigate",
+    "tr": "hafifletmek, etkisini azaltmak",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Planting trees helps mitigate urban heat waves.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "candid",
+    "tr": "samimi, dobra, açık sözlü",
+    "level": 9,
+    "cefr": "C2",
+    "example": "She gave a candid interview about her early failures.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "meticulous",
+    "tr": "titiz, aşırı özenli",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The restoration required meticulous attention to detail.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "alleviate",
+    "tr": "dindirmek, hafifletmek",
+    "level": 9,
+    "cefr": "C2",
+    "example": "New transit lanes alleviated congestion across downtown.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "conundrum",
+    "tr": "çözümü zor sorun, muamma",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Balancing privacy and safety remains a difficult conundrum.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "eloquent",
+    "tr": "belagatli, etkileyici konuşan",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Her eloquent speech moved the entire audience.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "precarious",
+    "tr": "tehlikeli, pamuk ipliğine bağlı",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The climber balanced on a precarious ledge.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "tenacious",
+    "tr": "inatçı, azimli, bırakmayan",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Her tenacious spirit carried her through every setback.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "vindicate",
+    "tr": "aklamak, haklı çıkarmak",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Later laboratory tests fully vindicated the researcher.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "exacerbate",
+    "tr": "kötüleştirmek, ağırlaştırmak",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Lack of sleep can exacerbate stress levels.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "lucid",
+    "tr": "berrak, açık, anlaşılır",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The professor wrote a lucid explanation of relativity.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "catalyst",
+    "tr": "katalizör, hızlandırıcı etken",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The grant served as a catalyst for local innovation.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "anomaly",
+    "tr": "anomali, olağandışılık",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Scientists spotted a strange anomaly in the satellite data.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "ubiquity",
+    "tr": "her yerde var olma durumu",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The ubiquity of wireless sensors changed agriculture.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "repercussion",
+    "tr": "yansıma, dolaylı sonuç",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Every delay carries a serious economic repercussion.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "discrepancy",
+    "tr": "tutarsızlık, çelişki, fark",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Notice the discrepancy between the two temperature logs.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "benevolent",
+    "tr": "hayırsever, iyiliksever",
+    "level": 9,
+    "cefr": "C2",
+    "example": "A benevolent donor funded the new science lab.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "unprecedented",
+    "tr": "eşi benzeri görülmemiş",
+    "level": 9,
+    "cefr": "C2",
+    "example": "The expedition faced unprecedented weather conditions.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "superfluous",
+    "tr": "gereksiz, lüzumsuz, fazla",
+    "level": 9,
+    "cefr": "C2",
+    "example": "Remove any superfluous words from the abstract.",
+    "source": "bonus_c2"
+  },
+  {
+    "en": "perspicacious",
+    "tr": "keskin zekalı, basiretli",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Only a perspicacious observer noticed the subtle flaw in the proof.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "obfuscate",
+    "tr": "kafa karıştırmak, bulandırmak",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Complex jargon often serves to obfuscate simple truths.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "recalcitrant",
+    "tr": "dikbaşlı, boyun eğmeyen",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "The recalcitrant committee refused to adopt the compromise.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "equanimity",
+    "tr": "soğukkanlılık, sükunet",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "She accepted both praise and criticism with calm equanimity.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "sesquipedalian",
+    "tr": "uzun ve ağdalı kelimeler kullanan",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "His sesquipedalian prose tired even the most patient readers.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "anachronistic",
+    "tr": "anakronik, çağına uymayan",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Using floppy disks today feels charmingly anachronistic.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "proclivity",
+    "tr": "eğilim, yatkınlık, meyil",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "He has a strong proclivity for solving intricate puzzles.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "pernicious",
+    "tr": "sinsice zararlı, yıkıcı",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Misinformation exerts a pernicious effect on public trust.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "magnanimous",
+    "tr": "ali cenap, gönlü geniş, bağışlayıcı",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "The champion was magnanimous in victory and praised her rival.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "esoteric",
+    "tr": "yalnızca uzmanların anladığı, gizemli",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "The paper relied on esoteric terminology few outsiders knew.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "inchoate",
+    "tr": "henüz gelişmemiş, şekillenmemiş",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Her proposal was still an inchoate outline awaiting data.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "mendacious",
+    "tr": "yalancı, aldatıcı",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "The mendacious report was quickly retracted after fact-checking.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "pusillanimous",
+    "tr": "yüreksiz, korkak, cesaretsiz",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Their pusillanimous retreat shocked their allies.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "quixotic",
+    "tr": "hayalperest, gerçek dışı derecede idealist",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Building a wooden bridge across the strait sounded quixotic.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "sycophant",
+    "tr": "dalkavuk, yağcı",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "A wise leader avoids surrounding themselves with sycophants.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "verisimilitude",
+    "tr": "gerçeğe benzerlik, gerçekçilik",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Historical photographs lent remarkable verisimilitude to the film.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "abnegation",
+    "tr": "feragat, kendini inkar etme",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Years of tireless research required quiet personal abnegation.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "laconic",
+    "tr": "özlü, az ve öz konuşan",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "He answered the lengthy accusation with a laconic 'no'.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "insouciant",
+    "tr": "umursamaz, kaygısız, gamsız",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "She strolled into the finals with an insouciant smile.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "deleterious",
+    "tr": "zarar verici, zedeleyici",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Excessive blue light may have deleterious effects on sleep.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "parsimonious",
+    "tr": "cimri, aşırı tutumlu",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "The parsimonious budget left no room for spare cables.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "surreptitious",
+    "tr": "gizli, el altından yapılan",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "He cast a surreptitious glance at the sealed envelope.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "ineffable",
+    "tr": "tarifi imkansız, sözle anlatılamaz",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Standing above the clouds brought an ineffable sense of peace.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "solipsistic",
+    "tr": "bencilce yalnızca kendini merkeze alan",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Such a solipsistic outlook ignores the needs of the group.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "extrapolate",
+    "tr": "verilerden geleceğe yönelik çıkarım yapmak",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Analysts cautiously extrapolate next year's demand from current trends.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "hegemony",
+    "tr": "hegemonya, baskın üstünlük",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Open standards eventually broke the firm's market hegemony.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "truculent",
+    "tr": "kavgacı, hırçın, saldırgan",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "His truculent tone turned a simple meeting into an argument.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "obsequious",
+    "tr": "aşırı itaatkar, yaltaklanan",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "The obsequious assistant agreed with every flawed suggestion.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "vituperative",
+    "tr": "ağır eleştirici, kırıcı, hakaret dolu",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Online debates too often descend into vituperative exchanges.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "capricious",
+    "tr": "maymun iştahlı, değişken, kaprisli",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Spring mountain weather is notoriously capricious.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "panacea",
+    "tr": "her derde deva, mutlak çare",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Technology alone is rarely a panacea for educational gaps.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "pellucid",
+    "tr": "pırıl pırıl, son derece berrak ve anlaşılır",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Her pellucid reasoning made the complex theorem effortless.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "recondite",
+    "tr": "anlaşılması güç, derin, karmaşık",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "Only specialists read that recondite treatise on optics.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "apotheosis",
+    "tr": "doruk nokta, zirve, mükemmel örnek",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "The symphony is considered the apotheosis of the composer's career.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "munificent",
+    "tr": "aşırı cömert, eli açık",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "A munificent scholarship allowed her to finish university.",
+    "source": "bonus_ielts95"
+  },
+  {
+    "en": "iconoclast",
+    "tr": "put kırıcı, yerleşik kalıplara karşı çıkan",
+    "level": 10,
+    "cefr": "IELTS 9.5",
+    "example": "The young architect was hailed as a daring iconoclast.",
+    "source": "bonus_ielts95"
+  }
+]

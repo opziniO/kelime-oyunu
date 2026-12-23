@@ -1,0 +1,11 @@
+Package: kelime-oyunu-pardus
+Version: 1.0.0
+Section: education
+Priority: optional
+Architecture: amd64
+Maintainer: Akif Altintas <proje@example.local>
+Depends: libc6, libgl1, libx11-6, libxcb1, libxcursor1, libxi6, libxrandr2, libxkbcommon0, fonts-dejavu-core, util-linux
+Description: Pardus ETAP uyumlu Rust tabanli Ingilizce Kelime Oyunu (TUBITAK)
+ FACEIT seviye halkasi, CS2 Premier tarzinda asimetrik Elo sistemi,
+ okullar arasi siralama, sansurlu ipucu, sureye karsi mod, rozetler,
+ teneffuslerde otomatik acilis ve 3 dakika hareketsizlikte otomatik kapanis.

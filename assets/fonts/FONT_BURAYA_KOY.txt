@@ -1,0 +1,5 @@
+Istege bagli ozel font koymak istersen:
+  assets/fonts/font.ttf
+
+Koymazsan uygulama Pardus/Linux'taki Turkce destekli DejaVu Sans / Noto Sans / Liberation Sans
+fontlarini otomatik yukler (ğ, ş, ı, İ, ö, ü, ç karakterleri sorunsuz gorunur).

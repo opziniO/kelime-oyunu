@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+
+chmod 755 /usr/bin/kelime-oyunu || true
+
+if command -v update-desktop-database >/dev/null 2>&1; then
+    update-desktop-database /usr/share/applications >/dev/null 2>&1 || true
+fi
+
+# Kullanici oturumlarinda teneffus zamanlayicisini varsayilan olarak tanimla.
+# Kullanici uygulama icindeki Ayarlar ekranindan istedigi zaman kapatabilir.
+if command -v systemctl >/dev/null 2>&1; then
+    systemctl --global enable kelime-oyunu-teneffus.timer >/dev/null 2>&1 || true
+fi
+
+echo "Kelime Oyunu kuruldu! Uygulamalar menusunden veya terminalden 'kelime-oyunu' yazarak baslatabilirsiniz."
+exit 0

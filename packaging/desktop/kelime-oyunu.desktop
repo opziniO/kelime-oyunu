@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Kelime Oyunu (Elo)
+GenericName=Ingilizce Kelime Oyunu
+Comment=Pardus ETAP uyumlu Rust tabanli Elo sistemli kelime oyunu
+Exec=/usr/bin/kelime-oyunu
+Terminal=false
+Categories=Education;Game;
+StartupNotify=true

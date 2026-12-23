@@ -1,0 +1,7 @@
+[Unit]
+Description=Kelime Oyunu Teneffus Otomatik Acilisi
+
+[Service]
+Type=simple
+Environment=DISPLAY=:0
+ExecStart=/usr/bin/flock -n %t/kelime-oyunu.lock /usr/bin/kelime-oyunu --auto-launch

@@ -1,0 +1,16 @@
+[Unit]
+Description=Teneffus saatlerinde Kelime Oyununu otomatik baslatir
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 09:10:00
+OnCalendar=Mon..Fri *-*-* 10:00:00
+OnCalendar=Mon..Fri *-*-* 10:50:00
+OnCalendar=Mon..Fri *-*-* 11:40:00
+OnCalendar=Mon..Fri *-*-* 12:30:00
+OnCalendar=Mon..Fri *-*-* 14:00:00
+OnCalendar=Mon..Fri *-*-* 14:50:00
+AccuracySec=5s
+Persistent=false
+
+[Install]
+WantedBy=timers.target
