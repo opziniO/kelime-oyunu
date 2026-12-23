@@ -1,25 +1,25 @@
-# Kelime Oyunu (Elo) — Pardus ETAP (TÜBİTAK Projesi)
+# Kelime Oyunu  — Pardus Destekli (TÜBİTAK Projesi)
 
-Tamamen **Rust (`eframe`/`egui` + OpenGL `glow`)** ile geliştirilmiş, 4 GB RAM ve 2. nesil Intel i3 mobil işlemcili Pardus ETAP akıllı tahtalarda bile akıcı çalışan, **FACEIT seviye halkalı**, **CS2 Premier tarzı asimetrik Elo sistemli**, **okullar arası sıralamalı**, **teneffüs zamanlayıcılı** ve **tek tıkla `.deb` kurulabilir** İngilizce kelime oyunu.
+Tamamen **Rust (eframe/egui + OpenGL glow)** ile geliştirilmiş, İşlemci ve RAM farketmeksizin akıcı bir şekilde çalışabilen, **okullar arası sıralamalı**, **teneffüs zamanlayıcılı** ve **tek tıkla kurulabilir** İngilizce kelime oyunu.(FACEIT 10 level olmanın artık TAM zamanı)
 
 ---
 
 ## Öne Çıkan Özellikler
 
-* **Kelime Havuzu (`assets/words.json`):**
-  * Gönderilen 4 kitap bölümündeki **200 kelime** (`book_s4_p1`–`p4`)
-  * Fotokopi quiz kağıtlarındaki **44 ekstra kelime** (`quiz_sheet`)
-  * Seviye dengesi için eklenen A1, A2, A2+, C2 ve IELTS 9.5 kelimeleriyle **toplam 360+ kelime**
-  * **Seviye koruması:** Seviye 1 (A1) oyuncusuna asla B2/C1/C2 kelime çıkmaz.
-* **FACEIT / CS2 Premier Tarzı Elo Sistemi:**
-  * Seviye 1–10 halkası (`1450 Elo = Seviye 7`) ve **4.000+ Elo = IELTS 9.5 Efsanesi**.
-  * Seri yaptıkça sorular zorlaşır; Elo yükseldikçe kazanılan puan düşer, yanlışta kesilen puan çok ağırlaşır (4.000 üstü neredeyse imkânsızdır).
+* **Kelime Havuzu:**
+  * BASIC COLLECTION VOCABULARY STU(DIES) 4 - **200 kelime** 
+  * RUN serisi quiz soruları **44 ekstra kelime** 
+  * Seviye dengesi için eklenen A1, A2, A2+, C2 ve IELTS 9.5 kelimeleriyle **toplam 360+ kelime** (ai reis sağolsun)
+  * **Seviye koruması:** Seviye 1 (A1) oyuncusuna asla B2/C1/C2 kelime çıkmaz.(engelli levele düşme önlemesi)
+* **Adaptif Elo Sistemi:**
+  * Seviye 1–10  (`1450 Elo = Seviye 7`) ve **4.000+ Elo = IELTS 9.5 Efsanesi**.
+  * Seri yaptıkça sorular zorlaşır; Elo yükseldikçe kazanılan puan düşer, yanlışta kesilen puan çok ağırlaşır (4.000 üstü neredeyse imkânsızdır(yersen)).
   * **SM-2 benzeri ağırlık:** Yanlış yapılan kelimeler daha sık tekrar karşımıza çıkar.
 * **Oyun Modları:** `KARIŞIK`, `ENG → TR`, `TR → ENG`, `BOŞLUK`, `SÜREYE KARŞI`
-* **Sansürlü `?` İpucu:** Örnek cümledeki hedef kelime sansürlenir ve cevabın harf iskeleti (`E _ _ R _`) gösterilir.
+* **Sansürlü `?` İpucu:** Örnek cümledeki hedef kelime sansürlenir ve cevabın harf iskeleti (`N _ G G _ R`) gösterilir.
 * **Rozet Sistemi (`SEÇİLEN` vitrini dahil):**
-  * `SCHOOLER` (Seviye 3 ve altına düşenlere)
-  * `2026` (Herkese açık)
+  * `SCHOOLER` (Seviye 3 ve altına düşenlere 🥀🥀🥀)
+  * `2026` (2026 yılında oynayanlara)
   * `SÜREYE KARŞI` (Süreye karşı modunda 10+ soru veya 5 seri)
   * `1.000 SORU` (Toplam 1.000 soru çözenlere)
   * `SEZON 1.Sİ`, `SEZON 4.SÜ`, `SEZON 7.Sİ` (Sıralamada 1., ilk 4, ilk 7)
@@ -33,7 +33,7 @@ Tamamen **Rust (`eframe`/`egui` + OpenGL `glow`)** ile geliştirilmiş, 4 GB RAM
 
 ---
 
-## Klasör Yapısı (GitHub Reposu İçin Hazır)
+## Klasör Yapısı (GitHub Reposu İçin Hazır)(gelecekte lazım olur %99)
 
 ```text
 kelime-oyunu-pardus/
