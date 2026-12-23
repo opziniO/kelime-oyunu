@@ -1251,8 +1251,8 @@ impl WordGameApp {
                                 let keep_settings = self.save.settings.clone();
                                 self.save = SaveData::default();
                                 self.save.name = keep_name;
+                                self.save.onboarded = !keep_school.trim().is_empty();
                                 self.save.school = keep_school;
-                                self.save.onboarded = !keep_school.is_empty();
                                 self.save.settings = keep_settings;
                                 self.confirm_reset = false;
                                 self.save_now();
