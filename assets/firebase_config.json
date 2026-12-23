@@ -1,4 +1,4 @@
 {
-  "database_url": "",
+  "database_url": "https://sinif-ai-default-rtdb.europe-west1.firebasedatabase.app/",
   "note": "Firebase Realtime Database URL adresini buraya yapistir (ornek: https://proje-adi-default-rtdb.europe-west1.firebasedatabase.app). Bos birakirsan uygulama cevrimdisi/lokal demo modda calisir."
 }
