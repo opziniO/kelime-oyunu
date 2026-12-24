@@ -59,29 +59,8 @@ kelime-oyunu-pardus/
 
 ---
 
-## Adım Adım Kullanım (Windows'tan GitHub'a & Pardus'a)
-
-### 1. Görselleri Ekle
-* Arka plan fotoğrafını **`assets/anitkabir.png`** (en fazla 1920×1080) olarak koy.
-* 7 rozet dosyanı **`assets/badges/`** içine şu isimlerle at:
-  * `schooler.png`, `sezon_1.png`, `sezon_4.png`, `sezon_7.png`, `2026.png`, `sureye_karsi.png`, `1000_soru.png`
-
-### 2. Firebase Bağla (İsteğe Bağlı)
-* Mevcut Firebase projende **Realtime Database** oluştur (konum: Europe-West1).
-* URL'yi **`assets/firebase_config.json`** içindeki `"database_url"` alanına yapıştır (örnek: `"https://projem-default-rtdb.europe-west1.firebasedatabase.app"`).
-* Boş bırakırsan uygulama yine çalışır (çevrimdışı lokal sıralama).
-
-### 3. GitHub Reposu Oluştur ve `.deb` Al
-1. GitHub'da yeni bir repo oluştur (ör. `kelime-oyunu-pardus`).
-2. Bu klasörün içindeki **tüm dosya ve klasörleri** (`.github` klasörü dahil!) repoya yükle / pushla.
-3. GitHub'da **Actions** sekmesine gir → **`Build Pardus DEB`** çalıştırmasını bekle.
-4. Yeşil tik çıkınca içine girip en alttaki **Artifacts → `kelime-oyunu-pardus-deb`** dosyasını indir ve ZIP'ten `.deb` dosyasını çıkar.
-5. *(Kalıcı sürüm yayınlamak için repo içine `v1.0.0` etiketi/tag pushlarsan otomatik Release oluşur.)*
 
 ### 4. Pardus Akıllı Tahtaya Tek Tıkla Kur
-* İndirdiğin **`kelime-oyunu-pardus_1.0.0_amd64.deb`** dosyasına **çift tıkla** → **Pardus Paket Kurucu / Yükle** butonuna bas.
-* *(Terminalden kurmak istersen: `sudo apt install ./kelime-oyunu-pardus_1.0.0_amd64.deb`)*
-* Kurulumdan sonra **Uygulamalar → Eğitim → Kelime Oyunu (Elo)** kısayolundan açabilirsin.
 * Teneffüs saatlerini ve otomatik aç/kapat ayarlarını doğrudan uygulama içindeki **⚙ Ayarlar** ekranından değiştirebilirsin!
 * Tahtada grafik sorunu (siyah ekran) yaşarsan test için: `LIBGL_ALWAYS_SOFTWARE=1 kelime-oyunu`
 
