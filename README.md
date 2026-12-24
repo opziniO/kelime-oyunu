@@ -33,7 +33,7 @@ Tamamen **Rust (eframe/egui + OpenGL glow)** ile geliştirilmiş, İşlemci ve R
 
 ---
 
-## Klasör Yapısı (GitHub Reposu İçin Hazır)(gelecekte lazım olur %99)
+## Klasör Yapısı (Ugulamayı geliştirmek isteyenler için)
 
 ```text
 kelime-oyunu-pardus/
