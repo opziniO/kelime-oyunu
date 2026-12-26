@@ -13,7 +13,15 @@ cargo build --release
 
 echo "[2/4] .deb klasor yapisi hazirlaniyor..."
 rm -rf build_deb_work
-mkdir -p   "${WORK_DIR}/DEBIAN"   "${WORK_DIR}/usr/bin"   "${WORK_DIR}/usr/share/${BIN_NAME}/assets/badges"   "${WORK_DIR}/usr/share/${BIN_NAME}/assets/fonts"   "${WORK_DIR}/usr/share/applications"   "${WORK_DIR}/etc/systemd/user"
+mkdir -p \
+  "${WORK_DIR}/DEBIAN" \
+  "${WORK_DIR}/usr/bin" \
+  "${WORK_DIR}/usr/share/${BIN_NAME}/assets/badges" \
+  "${WORK_DIR}/usr/share/${BIN_NAME}/assets/fonts" \
+  "${WORK_DIR}/usr/share/applications" \
+  "${WORK_DIR}/usr/share/pixmaps" \
+  "${WORK_DIR}/usr/share/icons/hicolor/256x256/apps" \
+  "${WORK_DIR}/etc/systemd/user"
 
 cp packaging/DEBIAN/control "${WORK_DIR}/DEBIAN/control"
 sed -i "s/^Version:.*/Version: ${VERSION}/" "${WORK_DIR}/DEBIAN/control"
@@ -26,6 +34,15 @@ cp "target/release/${BIN_NAME}" "${WORK_DIR}/usr/bin/${BIN_NAME}"
 chmod 0755 "${WORK_DIR}/usr/bin/${BIN_NAME}"
 
 cp -r assets/* "${WORK_DIR}/usr/share/${BIN_NAME}/assets/"
+
+ICON_SRC="assets/icon.png"
+if [ ! -f "${ICON_SRC}" ]; then
+  ICON_SRC="assets/badges/2026.png"
+fi
+cp "${ICON_SRC}" "${WORK_DIR}/usr/share/pixmaps/${BIN_NAME}.png"
+cp "${ICON_SRC}" "${WORK_DIR}/usr/share/icons/hicolor/256x256/apps/${BIN_NAME}.png"
+chmod 0644 "${WORK_DIR}/usr/share/pixmaps/${BIN_NAME}.png" "${WORK_DIR}/usr/share/icons/hicolor/256x256/apps/${BIN_NAME}.png"
+
 cp packaging/desktop/kelime-oyunu.desktop "${WORK_DIR}/usr/share/applications/kelime-oyunu.desktop"
 cp packaging/systemd/kelime-oyunu-teneffus.service "${WORK_DIR}/etc/systemd/user/"
 cp packaging/systemd/kelime-oyunu-teneffus.timer "${WORK_DIR}/etc/systemd/user/"
