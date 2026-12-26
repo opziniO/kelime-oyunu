@@ -3593,6 +3593,17 @@ impl eframe::App for WordGameApp {
             let elapsed = self.last_activity.elapsed().as_secs();
             if elapsed >= IDLE_LIMIT_SECS {
                 self.save_now();
+                #[cfg(target_os = "linux")]
+                {
+                    let ok = Command::new("systemctl")
+                        .arg("poweroff")
+                        .status()
+                        .map(|s| s.success())
+                        .unwrap_or(false);
+                    if !ok {
+                        let _ = Command::new("poweroff").status();
+                    }
+                }
                 ctx.send_viewport_cmd(egui::ViewportCommand::Close);
                 return;
             }
@@ -4807,14 +4818,14 @@ fn main() -> eframe::Result<()> {
 
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
-            .with_title("Kelime Oyunu (Elo) — Pardus ETAP")
+            .with_title("YDT 80⭐")
             .with_inner_size([1280.0, 720.0])
             .with_min_inner_size([860.0, 540.0]),
         ..Default::default()
     };
 
     eframe::run_native(
-        "Kelime Oyunu (Elo)",
+        "YDT 80",
         options,
         Box::new(|cc| Ok(Box::new(WordGameApp::new(cc)))),
     )
