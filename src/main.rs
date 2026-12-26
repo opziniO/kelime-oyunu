@@ -3593,7 +3593,6 @@ lobby.updated_at = unix_secs();
                                                 },
                                             );
                                         });
-                                    });
                                 ui.add_space(4.0);
                             }
                         }
