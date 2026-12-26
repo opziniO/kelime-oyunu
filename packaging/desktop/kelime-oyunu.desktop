@@ -1,9 +1,10 @@
 [Desktop Entry]
 Type=Application
-Name=Kelime Oyunu (Elo)
-GenericName=Ingilizce Kelime Oyunu
-Comment=Pardus ETAP uyumlu Rust tabanli Elo sistemli kelime oyunu
+Name=YDT 80⭐
+GenericName=YDT 80⭐
+Comment=Pardus ETAP uyumlu Rust tabanlı Elo sistemli İngilizce kelime oyunu
 Exec=/usr/bin/kelime-oyunu
+Icon=/usr/share/pixmaps/kelime-oyunu.png
 Terminal=false
 Categories=Education;Game;
 StartupNotify=true
