@@ -2208,7 +2208,7 @@ lobby.updated_at = unix_secs();
         let max_hp = lobby.max_hp.max(1);
 
         ui.add_space(10.0);
-       egui::Frame::none()
+        egui::Frame::none()
             .fill(Color32::from_rgba_unmultiplied(24, 26, 34, 232))
             .rounding(Rounding::same(22.0))
             .inner_margin(egui::Margin::symmetric(20.0, 12.0))
@@ -2995,8 +2995,6 @@ lobby.updated_at = unix_secs();
                                             });
                                         });
                                 });
-
- 
                             });
 
                         right.add_space(12.0);
@@ -3593,11 +3591,11 @@ lobby.updated_at = unix_secs();
                                                 },
                                             );
                                         });
+                                    });
                                 ui.add_space(4.0);
                             }
                         }
                     }
-                });
                 });
             });
     }
