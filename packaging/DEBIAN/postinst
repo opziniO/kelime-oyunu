@@ -7,11 +7,37 @@ if command -v update-desktop-database >/dev/null 2>&1; then
     update-desktop-database /usr/share/applications >/dev/null 2>&1 || true
 fi
 
-# Kullanici oturumlarinda teneffus zamanlayicisini varsayilan olarak tanimla.
-# Kullanici uygulama icindeki Ayarlar ekranindan istedigi zaman kapatabilir.
+if command -v gtk-update-icon-cache >/dev/null 2>&1; then
+    gtk-update-icon-cache -f -t /usr/share/icons/hicolor >/dev/null 2>&1 || true
+fi
+
+SRC_DESKTOP="/usr/share/applications/kelime-oyunu.desktop"
+if [ -f "$SRC_DESKTOP" ]; then
+    for skel_dir in "/etc/skel/Masaüstü" "/etc/skel/Desktop"; do
+        mkdir -p "$skel_dir" 2>/dev/null || true
+        cp "$SRC_DESKTOP" "$skel_dir/kelime-oyunu.desktop" 2>/dev/null || true
+        chmod 755 "$skel_dir/kelime-oyunu.desktop" 2>/dev/null || true
+    done
+
+    for home_dir in /home/*; do
+        [ -d "$home_dir" ] || continue
+        user_name=$(basename "$home_dir")
+        id "$user_name" >/dev/null 2>&1 || continue
+        user_group=$(id -gn "$user_name")
+        for desk in "$home_dir/Masaüstü" "$home_dir/Desktop"; do
+            if [ -d "$desk" ]; then
+                target="$desk/kelime-oyunu.desktop"
+                cp "$SRC_DESKTOP" "$target" || continue
+                chown "$user_name:$user_group" "$target" 2>/dev/null || true
+                chmod 755 "$target" || true
+            fi
+        done
+    done
+fi
+
 if command -v systemctl >/dev/null 2>&1; then
     systemctl --global enable kelime-oyunu-teneffus.timer >/dev/null 2>&1 || true
 fi
 
-echo "Kelime Oyunu kuruldu! Uygulamalar menusunden veya terminalden 'kelime-oyunu' yazarak baslatabilirsiniz."
+echo "YDT 80⭐ kuruldu!"
 exit 0
